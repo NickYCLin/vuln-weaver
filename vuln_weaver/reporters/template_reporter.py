@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
 
 from docx.shared import Inches
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 
 from vuln_weaver.models import DiffReport, DiffStatus, ReportMeta, ScanReport
 from vuln_weaver.reporters.base import BaseReporter
